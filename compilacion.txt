@@ -1,0 +1,4 @@
+byaccj -J logo.y
+find . -name "*.class" -delete
+javac *.java
+java Main
